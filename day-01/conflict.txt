@@ -1,5 +1,2 @@
-<<<<<<< HEAD
-From A
-=======
-FROM B
->>>>>>> branch-b
+From A 
+
