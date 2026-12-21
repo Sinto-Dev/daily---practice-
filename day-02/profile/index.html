@@ -9,9 +9,9 @@
     <header>
         <h1>Hey I'm Sinto</h1>
         <ul>
-            <li>About</li>
-            <li>Skills</li>
-            <li>Learning Path</li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#learning-path">Learning Path</a></li>
         </ul>
     </header>
     <main>
@@ -39,9 +39,35 @@
         </section>
         <section>
             <h2>Contact</h2>
-            <label for="name">Full Name</label>
-            <input type="name" id="name" name="name" required minlength="5">
-        </section>
+            <form action="#" method="get">
+                <label for="name">Full Name</label>
+                <input type="name" id="name" name="name" required minlength="5">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <label for="phone">Phone Number</label>
+                <input type="text" name="phone" id="phone">
+                <label for="topic">Topic</label>
+                <select name="topic" id="topic">
+                    <option value="">Choose a Topic</option>
+                    <option value="art">Art</option>
+                    <option value="technology">Technology</option>
+                    <option value="history">History</option>
+                </select>
+                <label for="message">Message</label>
+                <textarea name="message" id="message" placeholder="Send us a message we would love to here from you" minlength="10" maxlength="140"></textarea>
+
+                <fieldset>
+                    <legend>Preferred Contact method</legend>
+                    <input type="radio" name="contact" id="by-email" value="email">
+                    <label for="by-email">Email</label>
+                    <input type="radio" name="contact" id="by-phone" value="phone">
+                    <label for="by-phone">Phone</label>
+                </fieldset>
+                <input type="checkbox" name="newsletter" id="newsletter">
+                <label for="newsletter">Subscribe for updates</label>
+                <button type="submit">Submit</button>
+            </form>
+    </section>
         
     </main>
     <footer>&copy;Sinto 2026 We up</footer>
